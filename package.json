@@ -1,0 +1,16 @@
+{
+  "name": "omishti-infrastructure-hero",
+  "version": "1.0.0",
+  "description": "Premium Hero Section for O'Mishti Infrastructure",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx http-server -p 3000"
+  },
+  "keywords": [
+    "omishti",
+    "infrastructure",
+    "premium-hero"
+  ],
+  "author": "Antigravity",
+  "license": "ISC"
+}
